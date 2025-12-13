@@ -48,7 +48,7 @@ export function BookingModal({ serviceName, price }: { serviceName: string; pric
                         </div>
                         <h2 className="text-2xl font-bold mb-2">Booking Confirmed!</h2>
                         <p className="text-muted-foreground">
-                            {serviceName} will arrive within 10 minutes provided traffic allows.
+                            {serviceName} will arrive within 10 minutes-provided traffic allows.
                         </p>
                     </div>
                 ) : (
